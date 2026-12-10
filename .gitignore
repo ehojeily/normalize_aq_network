@@ -1,0 +1,8 @@
+# mac OS specific files
+.DS_Store
+
+# C extensions
+*.so
+
+# data
+hourly_level0_bulk.csv
